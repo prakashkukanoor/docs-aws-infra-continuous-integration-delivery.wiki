@@ -1,4 +1,5 @@
-# Welcome to the AWS INFRASTRUCTURE CONTINUOUS INTEGRATION AND DELIVERY project.
+# Introduction
+Welcome to the AWS INFRASTRUCTURE CONTINUOUS INTEGRATION AND DELIVERY project.
 
 ## High level objectives
 * Create a secure, highly available, scalable aws infrastructure
