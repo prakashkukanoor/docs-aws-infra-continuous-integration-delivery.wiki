@@ -6,4 +6,7 @@ Welcome to the AWS INFRASTRUCTURE CONTINUOUS INTEGRATION AND DELIVERY project.
 * Create terraform modules to provision the infrastructure
 * Integrate terraform & terragrunt with harness tool to create the infrastructure
 
-
+## Tools
+* Terraform
+* Terragrunt
+* Gitactions
